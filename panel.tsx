@@ -1,8 +1,8 @@
 import type { Context } from "@opencode/plugin/tui/context";
 import { measureEditText } from "@opentui/core";
 import { createMemo, createSignal, For, Show } from "solid-js";
-import { quickInfo } from "../shared/session-data.ts";
-import { number, sessionMetrics } from "../shared/metrics.ts";
+import { quickInfo } from "./lib/session-data.ts";
+import { number, sessionMetrics } from "./lib/metrics.ts";
 
 export function Activity(props: { context: Context; sessionID: string; width?: number; expanded: boolean; toggle: () => void; openPath?: (path: string) => void }) {
   const context = props.context;

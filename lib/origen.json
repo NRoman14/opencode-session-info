@@ -1,0 +1,12 @@
+{
+  "source": "opencode-personal-shared",
+  "files": [
+    "metrics.ts",
+    "mouse.ts",
+    "panels/contract.ts",
+    "panels/registry.ts",
+    "path-dialog.tsx",
+    "path.ts",
+    "session-data.ts"
+  ]
+}

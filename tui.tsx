@@ -1,8 +1,8 @@
 import { Plugin } from "@opencode/plugin/tui";
 import type { BoxRenderable } from "@opentui/core";
 import { createSignal, onCleanup } from "solid-js";
-import { getPanelRegistry } from "../shared/panels/registry.ts";
-import { createPathDialog } from "../shared/path-dialog.tsx";
+import { getPanelRegistry } from "./lib/panels/registry.ts";
+import { createPathDialog } from "./lib/path-dialog.tsx";
 import { Activity } from "./panel.tsx";
 import { maskNativeInfo } from "./native-mask.ts";
 
