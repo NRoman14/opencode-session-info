@@ -1,0 +1,15 @@
+{
+  "name": "opencode-personal-session-info",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.tsx"
+  },
+  "peerDependencies": {
+    "@opentui/solid": "0.9.18",
+    "solid-js": "1.9.17",
+    "@opencode/plugin": "2.6.4",
+    "@opentui/core": "0.9.18"
+  }
+}
